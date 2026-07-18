@@ -55,7 +55,7 @@ The indicator serves as an objective tool for trend exhaustion:
 ## 🛠️ Input Configuration
 
 ### Core Statistical Settings
-* `MFI Execution Period` (Default: 14): The calculation loop window for the primary money flow capture.
+* `MFI Execution Period` (Default: 21): The calculation loop window for the primary money flow capture.
 * `Z-Score Sample Window` (Default: 100): The broad historical lookback matrix used to formulate stable mean and variance thresholds.
 
 ## 📜 License
