@@ -36,6 +36,7 @@ The oscillator dynamic line and background colors adapt instantly based on stand
 ---
 
 ## 📈 Analytical Use Cases & Market Interpretation (Case Study)
+<img width="1818" height="887" alt="ANTM_2026-07-18_23-40-52" src="https://github.com/user-attachments/assets/8d7e46c6-599d-427c-bc90-9d9abe08b384" />
 
 Unlike lagging retail indicators, the MFI Z-Score excels at capturing institutional footprints through divergence and volume anomalies before price expansions occur.
 
